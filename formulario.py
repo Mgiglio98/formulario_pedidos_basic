@@ -150,7 +150,6 @@ OBRA_EXECUTIVOS = {
     ],
     "2610 - A. DE G. DOS A. DO EDIFÍCIO URBANO": [
         {"executivo": "Rafael Lima", "email": "rafael.lima@osborne.com.br"},
-        {"executivo": "Sarah Mazeto", "email": "sarah.mazeto@osborne.com.br"},
         {"executivo": "Bruno Brito", "email": "bruno.brito@osborne.com.br"},
     ],
     "2611 - GUILHERME BOTTURA": [
@@ -162,6 +161,7 @@ OBRA_EXECUTIVOS = {
     ],
     "2613 - ODARA BRASIL LTDA": [
         {"executivo": "Najara Camargo", "email": "najara.camargo@osborne.com.br"},
+        {"executivo": "Sarah Mazeto", "email": "sarah.mazeto@osborne.com.br"},
     ],
     "2614 - CAROLINE DA SILVA RODRIGUES": [
         {"executivo": "Alberto Teixeira", "email": "alberto.teixeira@osborne.com.br"},
