@@ -334,6 +334,7 @@ def enviar_email_manifesto(
     solicitante,
     data_solicitacao,
     obra,
+    cnpj_obra,
     prazo_manifesto,
     residuo,
     tipo_retirada,
@@ -395,6 +396,7 @@ DADOS DA SOLICITAÇÃO
 Solicitante: {solicitante}
 Data da solicitação: {data_solicitacao.strftime("%d/%m/%Y")}
 Obra: {obra}
+CNPJ/CPF da Obra: {cnpj_obra}
 Prazo para geração do Manifesto: {prazo_manifesto.strftime("%d/%m/%Y")}
 
 DADOS DO RESÍDUO
@@ -687,6 +689,33 @@ if tipo_processo == TIPO_MANIFESTO_RJ:
                 "Prazo mínimo de 2 dias após a solicitação."
             )
 
+        # --- Autopreenchimento do CNPJ/CPF da obra ---
+        obra_selecionada = st.session_state.get("obra_selecionada", "")
+        cnpj_obra = ""
+
+        if obra_selecionada:
+            filtro = df_empreend["EMPREENDIMENTO"] == obra_selecionada
+
+            if filtro.any():
+                dados_obra = df_empreend.loc[filtro].iloc[0]
+                documento = dados_obra["CNPJ"]
+
+                if pd.notna(documento):
+                    cnpj_obra = str(documento).strip()
+
+                    if cnpj_obra.endswith(".0"):
+                        cnpj_obra = cnpj_obra[:-2]
+
+        st.text_input(
+            "CNPJ/CPF",
+            value=cnpj_obra,
+            disabled=True,
+            key="manifesto_cnpj_obra",
+        )
+
+        st.markdown("---")
+
+        
         st.markdown("---")
 
         st.markdown("**Dados do Resíduo**")
@@ -977,6 +1006,8 @@ if tipo_processo == TIPO_MANIFESTO_RJ:
                         "obra_selecionada",
                         "",
                     ),
+
+                    cnpj_obra=cnpj_obra,
         
                     prazo_manifesto=prazo_manifesto,
         
