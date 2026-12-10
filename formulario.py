@@ -706,11 +706,12 @@ if tipo_processo == TIPO_MANIFESTO_RJ:
                     if cnpj_obra.endswith(".0"):
                         cnpj_obra = cnpj_obra[:-2]
 
+        st.session_state["manifesto_cnpj_obra"] = cnpj_obra
+
         st.text_input(
             "CNPJ/CPF",
-            value=cnpj_obra,
-            disabled=True,
             key="manifesto_cnpj_obra",
+            disabled=True,
         )
 
         st.markdown("---")
