@@ -744,7 +744,7 @@ if tipo_processo == TIPO_MANIFESTO_RJ:
         tipo_quantidade = st.radio(
             "Tipo de retirada",
             [
-                "Caçamba padrão - 4 toneladas por caçamba",
+                "Caçamba padrão - 5 toneladas por caçamba",
                 "Bota-fora de areia",
             ],
             key="manifesto_tipo_quantidade",
@@ -753,7 +753,7 @@ if tipo_processo == TIPO_MANIFESTO_RJ:
 
         if (
             tipo_quantidade
-            == "Caçamba padrão - 4 toneladas por caçamba"
+            == "Caçamba padrão - 5 toneladas por caçamba"
         ):
 
             col1, col2 = st.columns(2)
@@ -767,7 +767,7 @@ if tipo_processo == TIPO_MANIFESTO_RJ:
                     key="manifesto_qtd_cacambas",
                 )
 
-            peso_total = qtd_cacambas * 4
+            peso_total = qtd_cacambas * 5
 
             with col2:
                 st.text_input(
@@ -777,7 +777,7 @@ if tipo_processo == TIPO_MANIFESTO_RJ:
                 )
 
             st.caption(
-                f"{qtd_cacambas} caçamba(s) x 4 toneladas "
+                f"{qtd_cacambas} caçamba(s) x 5 toneladas "
                 f"= {peso_total:g} toneladas."
             )
 
