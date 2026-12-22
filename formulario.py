@@ -90,7 +90,6 @@ if "data_pedido" not in st.session_state:
 ADM_EMAILS = {
     "Maria Eduarda": "maria.eduarda@osborne.com.br",
     "Joice": "joice.oliveira@osborne.com.br",
-    "Micaele": "micaele.ferreira@osborne.com.br",
     "Graziele": "graziele.horacio@osborne.com.br",
     "Roberto": "roberto.santos@osborne.com.br",
     "Fabio": "fabio.maia@osborne.com.br"
@@ -99,20 +98,17 @@ ADM_EMAILS = {
 OBRA_EXECUTIVOS = {
     "2505 - EW ADMINISTRADORA LTDA": [
         {"executivo": "Felipe Duarte", "email": "felipe.duarte@osborne.com.br"},
+        {"executivo": "Rodrigo Moura", "email": "rodrigo.moura@osborne.com.br"},
     ],
     "2506 - KÁTIA FERREIRA DE BARROS": [
         {"executivo": "Vitor Carvalho", "email": "vitor.carvalho@osborne.com.br"},
         {"executivo": "Danielle Monteiro", "email": "danielle.monteiro@osborne.com.br"},
+        {"executivo": "Juliana Marins", "email": "juliana.marins@osborne.com.br"},
     ],
     "2507 - KÁTIA FERREIRA DE BARROS": [
         {"executivo": "Vitor Carvalho", "email": "vitor.carvalho@osborne.com.br"},
         {"executivo": "Danielle Monteiro", "email": "danielle.monteiro@osborne.com.br"},
-    ],
-    "2510 - SAMAUMA EMPREEND. SERV. E PART. LTDA.": [
-        {"executivo": "Alberto Teixeira", "email": "alberto.teixeira@osborne.com.br"},
-    ],
-    "2511 - 1807 PARTICIPAÇÕES LTDA": [
-        {"executivo": "Andre Pestana", "email": "andre.pestana@osborne.com.br"},
+        {"executivo": "Juliana Marins", "email": "juliana.marins@osborne.com.br"},
     ],
     "2512 - ROBERTO KLABIN MARTINS XAVIER": [
         {"executivo": "Leonardo Devico", "email": "leonardo.devico@osborne.com.br"},
@@ -125,13 +121,12 @@ OBRA_EXECUTIVOS = {
         {"executivo": "Beatriz Casellato", "email": "beatriz.casellato@osborne.com.br"},
     ],
     "2601 - REGINA CAMPOS S. MORAES ABREU": [
-        {"executivo": "Marcos Varjão", "email": "marcos.varjao@osborne.com.br"},
         {"executivo": "Ana Luísa Sanioto", "email": "ana.sanioto@osborne.com.br"},
     ],
     "2602 - RENATA STUHLBERGER": [
         {"executivo": "Leonardo Devico", "email": "leonardo.devico@osborne.com.br"},
     ],
-    "2604 - ANDRE FRANCO SALES": [
+    "2604 - ANDRÉ FRANCO SALES": [
         {"executivo": "Andre Pestana", "email": "andre.pestana@osborne.com.br"},
     ],
     "2605 - ALESSANDRO ARDUINI": [
@@ -143,14 +138,11 @@ OBRA_EXECUTIVOS = {
     ],
     "2607 - DAN DAN EMPREENDIMENTOS": [
         {"executivo": "Maurício Trindade", "email": "mauricio.trindade@osborne.com.br"},
-        {"executivo": "Felipe Schwartz", "email": "felipe.schwartz@osborne.com.br"},
-    ],
-    "2608 - MARIA CAROLINA C. M. DE GOUVÊA": [
-        {"executivo": "Andre Pestana", "email": "andre.pestana@osborne.com.br"},
     ],
     "2610 - A. DE G. DOS A. DO EDIFÍCIO URBANO": [
         {"executivo": "Rafael Lima", "email": "rafael.lima@osborne.com.br"},
         {"executivo": "Bruno Brito", "email": "bruno.brito@osborne.com.br"},
+        {"executivo": "Sofia Goes", "email": "sofia.goes@osborne.com.br"},
     ],
     "2611 - GUILHERME BOTTURA": [
         {"executivo": "Carolina Oliveira", "email": "carolina.oliveira@osborne.com.br"},
@@ -165,15 +157,16 @@ OBRA_EXECUTIVOS = {
     ],
     "2614 - CAROLINE DA SILVA RODRIGUES": [
         {"executivo": "Alberto Teixeira", "email": "alberto.teixeira@osborne.com.br"},
-        {"executivo": "Jose Lenilson", "email": "jose.lenilson@osborne.com.br"},
+        {"executivo": "Giullian Moura", "email": "giullian.moura@osborne.com.br"},
+        {"executivo": "Antonio Felix", "email": "antonio.felix@osborne.com.br"},
     ],
      "2615 - ANITA BAGGIO BARRETO": [
         {"executivo": "Alberto Teixeira", "email": "alberto.teixeira@osborne.com.br"},
         {"executivo": "Giullian Moura", "email": "giullian.moura@osborne.com.br"},
+        {"executivo": "Antonio Felix", "email": "antonio.felix@osborne.com.br"},
     ],
      "2616 - MARCELO MUNIZ DE SOUZA SIMAS": [
         {"executivo": "Maurício Trindade", "email": "mauricio.trindade@osborne.com.br"},
-        {"executivo": "Felipe Schwartz", "email": "felipe.schwartz@osborne.com.br"},
     ],
 }
 
